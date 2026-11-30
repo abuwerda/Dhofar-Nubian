@@ -1,59 +1,17 @@
-
-<!-- README.md is generated from README.Rmd. Please edit that file -->
-
-
-[![minimal R version](https://img.shields.io/badge/R%3E%3D-3.2.4-brightgreen.svg)](https://cran.r-project.org/) 
-[![Licence](https://img.shields.io/github/license/mashape/apistatus.svg)](http://choosealicense.com/licenses/mit/)
-
 # Lithic miniaturization and technological innovation on the Southern Dispersal Route out of Africa
 
-This repository contains the data and code for our paper:
+**This compendium has moved to Zenodo.** Version 2.0, with the code, the full database and all outputs, is at https://doi.org/10.5281/zenodo.24688409. It corrects errors of version 1.0 that reached Table 3 and Fig. S38 of the paper; the README of the Zenodo record gives the corrected values. Please use and cite the Zenodo record.
 
-> Jeffrey Ian Rose, Vitaly I. Usyk, Michelle R. Bebber, Amir Beshkani, Nuno Bicho, João Cascalheira, Dominik Chlachula, Metin I. Eren, Roman Garba, Ali Al Mahrooqi, Muati Al Muati, Osama Samawi, Anthony E. Marks, (2025). *Lithic miniaturization and technological innovation on the Southern Dispersal Route out of Africa*
+This repository holds only the rendered document of version 2.0, served at https://abuwerda.github.io/Dhofar-Nubian/Analysis.html, the searchable site cited in the paper.
 
-### How to cite
+## Paper
 
-Please cite this compendium as:
+Rose, J.I., Usyk, V.I., Bebber, M., Beshkani, A., Bicho, N., Cascalheira, J., Chlachula, D., Eren, M., Garba, R., Al Mahrooqi, A., Al Muati, M., Samawi, O., Marks, A.E., 2025. Lithic miniaturization and technological innovation on the Southern Dispersal Route out of Africa. *Journal of Paleolithic Archaeology* 8, 40. https://doi.org/10.1007/s41982-025-00235-0
 
-> Jeffrey Ian Rose, Vitaly I. Usyk, Michelle R. Bebber, Amir Beshkani, Nuno Bicho, João Cascalheira, Dominik Chlachula, Metin I. Eren, Roman Garba, Ali Al Mahrooqi, Muati Al Muati, Osama Samawi, Anthony E. Marks, (2025). *Compendium of R code and data for *Lithic miniaturization and technological innovation on the Southern Dispersal Route out of Africa*. Online at <https://doi.org/xxx/xxx>
+## Data and code
 
-## Contents
+Rose, J.I., Usyk, V.I., Bebber, M., Beshkani, A., Bicho, N., Cascalheira, J., Chlachula, D., Eren, M., Garba, R., Al Mahrooqi, A., Al Muati, M., Samawi, O., Marks, A.E., 2026. Code and data for: Lithic miniaturization and technological innovation on the Southern Dispersal Route out of Africa (Version 2.0). Zenodo. https://doi.org/10.5281/zenodo.24688410
 
-The **analysis** directory contains:
+## License
 
-- [:file\_folder: script](/analysis/script): Script to reproduce all plots and results in the paper
-- [:file\_folder: data](/analysis/data): Data used in the analysis.
-- [:file_folder:  supplementary-materials](/analysis/supplementary-materials):
-  Supplementary materials including notes and other documents prepared
-  and collected during the analysis.
-
-## How to run in your browser or download and run locally
-
-This research compendium has been developed using the statistical
-programming language R. To work with the compendium, you will need
-installed on your computer the [R
-software](https://cloud.r-project.org/) itself and optionally [RStudio
-Desktop](https://rstudio.com/products/rstudio/download/).
-
-You can download the compendium as a zip from from this URL:
-[master.zip](/archive/master.zip). After unzipping: - open the `.Rproj`
-file in RStudio - run `devtools::install()` to ensure you have the
-packages this analysis depends on (also listed in the
-[DESCRIPTION](/DESCRIPTION) file). - finally, open `analysis/script/analysis.R` and open it to produce the results
-
-### Licenses
-
-**Text and figures :**
-[CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/)
-
-**Code :** See the [DESCRIPTION](DESCRIPTION) file
-
-**Data :** [CC-0](http://creativecommons.org/publicdomain/zero/1.0/)
-attribution requested in reuse
-
-### Contributions
-
-We welcome contributions from everyone. Before you get started, please
-see our [contributor guidelines](CONTRIBUTING.md). Please note that this
-project is released with a [Contributor Code of Conduct](CONDUCT.md). By
-participating in this project you agree to abide by its terms.
+The code under the MIT License (see `LICENSE.md`), the data under CC0 1.0, with attribution requested in reuse, and the figures, tables and text under CC BY 4.0.
